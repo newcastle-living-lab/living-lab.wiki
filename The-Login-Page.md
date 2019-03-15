@@ -6,7 +6,7 @@ A default Living Lab instance has two user accounts: `admin` which allows access
 In addition, there are two defined roles within the platform: `admin` and `view`. The `admin` role provides the user with full access to the platform including the Design, Present, Library, and Playlist functions. The `view` role provides the user with access only to the Playlist function.
 
 ### Developer Notes
->The username and password are contained within the `config\users.json`file. Currently the administration of usernames and passwords is a manual process and requires the editing of the `config\users.json` file in order to add, edit and remove login access using the following example:
+The username and password are contained within the `config\users.json`file. Currently the administration of usernames and passwords is a manual process and requires the editing of the `config\users.json` file in order to add, edit and remove login access using the following example:
 
 ```javascript
 [
