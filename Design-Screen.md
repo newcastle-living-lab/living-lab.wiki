@@ -28,5 +28,5 @@ Click layer start to set this as the start state for this layer in the project.
 Click show all in the view pain. Click restore. This is a way of finding things that have their visibility set to false or their opacity set to 0. Note that fade in and out apply to opacity which is continuous and can be timed to be slow or quick. Appear and disappear apply to visibility and are instantaneous. (I use fades because I think they are easier on the eye.)
 Save the project.
 
-###Developer Notes
+### Developer Notes
 
