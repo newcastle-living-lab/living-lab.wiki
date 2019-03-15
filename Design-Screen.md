@@ -1,5 +1,7 @@
 ### Overview
 
+The Design Screen is a single-screen interface used to create and manage Living Lab projects. This includes opening, saving and deleting projects, adding objects and events to the project, and creating playlists
+
 ### Tutorial
 Note that only one design window can be open on any particular server.
 
