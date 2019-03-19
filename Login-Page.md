@@ -29,7 +29,7 @@ The username and password are contained within the `config\users.json`file. Curr
     }
 ]
 ```
-Once the file is saved, any passwords are then encrypted to prevent them from being displayed in plain text. 
+Once the file is saved, any passwords are then hashed on server startup to prevent them from being displayed in plain text. 
 
 **Authentication**
 
