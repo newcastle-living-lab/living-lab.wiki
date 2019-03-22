@@ -19,9 +19,12 @@ The Main Menu provides a way to create and open, and then edit the properties of
 Functions-wise, the following selections lead to the following outcomes:
 
 `new` – to create a new project.
+
 `projects` – lists current projects that have been saved on this server.
-`save` – the current project. *It is recommended that this is undertaken on a frequent basis*
-`save as new` – creates a new copy which should usually be renamed to distinguish it from the old version which will remain on the project list.
+
+`save` – the current project. *It is recommended that this is undertaken on a frequent basis.
+
+`save as new` – creates a new copy of a project. It is advised that the project name should be changed within the project properties in to distinguish it from the existing versions.
 
 Select new to create a new project.
 The project root appears in the object hierarchy pane and it will be highlighted. The object parameters appear in the lower left pane. The parameters in boxes can be edited.
