@@ -1,8 +1,8 @@
 ### Overview
 
-The Design Screen is a single-screen interface used to create and manage Living Lab projects. This includes opening, saving, editing, and deleting projects, adding Objects and events to the project canvas, adding and removing layers, and creating playlists which are used to playback events in a pre-defined order.
+The Design Screen is a single-screen interface used to create and manage Living Lab projects. The Design Screen allows for the opening, saving, editing, and deleting projects, adding Objects and events to the project canvas, adding and removing layers, and creating Playlists.
 
-Projects consist in a set of Layers - which would be the equivalent to a single slide in PowerPoint - whilst Layers consist of a set of graphical Objects. Objects may be either singular or grouped but may also be combined into a Group so they behave as a single Object when subjected to Events.
+Projects consist of a set of layers - which would be the equivalent to a single slide in PowerPoint - and consist of a set of graphical objects. Objects may be either singular or grouped but may also be combined into a Group so they behave as a single Object when subjected to Events.
 
 All Living Lab instances, by default, only enable one Design Screen to be opened at a time. This is to prevent the over-writing of projects when multiple administrators are accessing the same instance simultaneously.
 
@@ -16,7 +16,7 @@ The Main Menu provides a way to create and open, and then edit the properties of
 
 ![](https://www.livinglab.org.uk/tutorial/design-screen/design_screen_project_menu_open.png)
 
-Functions-wise, the following selections lead to the following outcomes:
+Function-wise, the following selections lead to the following outcomes:
 
 `new` – to create a new project.
 
