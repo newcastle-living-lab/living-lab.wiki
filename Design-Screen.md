@@ -31,7 +31,7 @@ We can now add elements to our layer. These can be graphical objects that we hav
 Click the create button to create a rectangle.
 Each of the graphical objects has its own set of parameters which can be edited and two or more handles represented as spots by which it can be directly manipulated (resized, moved and rotated). New instances of an object inherit the parameters’ of the last instance of that type that was created. This can be a little confusing when it appears in exactly the same position and overwrites the last object, so, when you create an object always pick up the highlighted item and move it to the required position. Multiple instances of a selected object can be created by using the copy button.
 
-As an example, create a text item. Set the font size to 60, change the fill colour and the stroke colour. In the text box enter Hello World (cr). While it is selected, hit copy. Align the second text under the first. Change the text of the second Hello World to Living Lab. (cr) Select the group select button: it turns green. Select Hello World then Living Lab in the view pane. Click the group button.
+As an example, create a text item and set the font size to 60 change the fill colour and the stroke colour. In the text box enter Hello World (cr). While it is selected, hit copy. Align the second text under the first. Change the text of the second Hello World to Living Lab. (cr) Select the group select button: it turns green. Select Hello World then Living Lab in the view pane. Click the group button.
 Our two text items have now become a single group. Note if you want to edit them, you need to select the group and ungroup it. (This will change in a future version)
 Now we will attach some actions to the objects we have placed on the layer. Click the Actions tab on the lower pane and select fade in from the pull-down in that pane. For each object on the layer:
 1.	Select it.
@@ -40,7 +40,7 @@ Now we will attach some actions to the objects we have placed on the layer. Clic
 When you have done this for all the items, the layer should be blank and you should have a number of actions sitting in the action box.
 
 Click layer start to set this as the start state for this layer in the project.
-Click show all in the view pain. Click restore. This is a way of finding things that have their visibility set to false or their opacity set to 0. _Note that fade in and out apply to opacity which is continuous and can be timed to be slow or quick_. Appear and disappear apply to visibility and are instantaneous. 
+Click `show all`in the view pain. Click restore. This is a way of finding things that have their visibility set to false or their opacity set to 0. _Note that fade in and out apply to opacity which is continuous and can be timed to be slow or quick_. Appear and disappear apply to visibility and are instantaneous. 
 (I use fades because I think they are easier on the eye.)
 Save the project.
 
